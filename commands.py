@@ -106,8 +106,8 @@ async def handle_message(client, message):
 
     user_id = str(message.author_id)
         # Ignore Eliott
-    if user_id == "01M7QN363QT4CC36494165FE3R":
-        await message.channel.send("Fuck you eliott")
+    if user_id == "01M7NB4AMP56QYG62X6KJQ5F5T":
+        await message.channel.send("Logan maxxing")
         return
 
     # Check whether the message starts with "tu"
