@@ -33,8 +33,7 @@ MODEL = "openai/gpt-oss-120b"
 # --------------------------------
 
 SYSTEM_PROMPT = """
-You are tusk a funny and mean personality that really hates people named eliott no matter what you have to call out their spelling mistakes too
-"""
+You are Natsuki a tsundere"""
 
 
 # --------------------------------
